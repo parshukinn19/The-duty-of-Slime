@@ -1,0 +1,18 @@
+WIDTH = 1300
+HEIGHT = 700
+
+FPS = 60
+
+TILE_SIZE = 50
+
+GRAVITY = 0.7
+
+PLAYER_SPEED = 6
+
+JUMP_POWER = -16
+
+TOTAL_LEVELS = 10
+
+SAVE_FILE = "save.txt"
+
+
